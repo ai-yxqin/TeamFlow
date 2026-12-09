@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TeamFlow · AI 会议协作与项目连续性平台</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Top Enterprise Navigation Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand">
+          <div class="brand-logo">TF</div>
+          <div>
+            <div class="brand-name">TeamFlow</div>
+            <div class="brand-sub">AI Project Continuity</div>
+          </div>
+        </div>
+
+        <div class="divider-v"></div>
+
+        <div class="project-switcher">
+          <label for="project-select" class="sr-only">当前项目</label>
+          <select id="project-select" class="select-control"></select>
+          <button id="btn-new-project" class="btn btn-ghost btn-sm" title="创建新项目">+ 新建项目</button>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="主功能导航">
+        <button class="nav-tab active" data-tab="review">会后审核台</button>
+        <button class="nav-tab" data-tab="memory">项目记忆看板</button>
+        <button class="nav-tab" data-tab="briefing">会前简报</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div id="mode-indicator" class="mode-pill mode-mock" title="点击切换大模型运行模式">
+          <span class="mode-dot"></span>
+          <span id="mode-label">Mock 演示模式</span>
+          <button id="btn-toggle-mode" class="btn-mode-switch">切换</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Project Meta Ribbon -->
+    <section id="project-banner" class="project-banner">
+      <div class="project-banner-main">
+        <div class="project-title-row">
+          <h1 id="project-title">加载中...</h1>
+          <span id="project-stage-badge" class="badge badge-neutral"></span>
+        </div>
+        <p id="project-desc" class="project-desc"></p>
+      </div>
+      <div class="project-stats" id="project-stats"></div>
+    </section>
+
+    <!-- Main Dynamic View Container -->
+    <main id="main-content" class="main-content">
+      <div class="loading-box">正在加载工作区...</div>
+    </main>
+  </div>
+
+  <!-- Modal Container -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
