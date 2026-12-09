@@ -2,7 +2,7 @@
 
 > 将分散在多次会议中的讨论沉淀为**可核实、可追溯、可持续演进**的结构化项目记忆，解决传统会议纪要“只记单场、跨会遗忘、决策变更无痕、AI 幻觉污染”的核心痛点。
 
-📄 **[在线预览 10 页 AI 产品经理作品集 Deck (PDF)](docs/TeamFlow_AIPM_Portfolio.pdf)**
+📄 **[在线预览作品理念和效果(PDF)](docs/TeamFlow_AIPM_Portfolio.pdf)**
 
 ---
 
